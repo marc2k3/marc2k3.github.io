@@ -10,7 +10,7 @@
 This is a panel for `Default UI` and `Columns UI` which displays all possible information about the playing item or
 focused playlist item when playback is stopped.
 
-One main feature is that can display multi-value tags nicely like this:
+One main feature is that it can display multi-value tags nicely like this:
 
 ![file info](../images/file-info.png)
 
