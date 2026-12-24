@@ -16,6 +16,9 @@ One main feature is that it can display multi-value tags nicely like this:
 
 ## Changes
 
+### 1.3
+- Minor bug fixes.
+
 ### 1.2
 - Improve colour handling when used with `Columns UI`.
 - You can now right click the column headers to turn alternate row shading on or off.
