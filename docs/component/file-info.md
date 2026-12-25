@@ -16,7 +16,7 @@ At first glance, it may look similar to the built in `Selection Properties` but 
 - it's single item only preferring now playing or the focused playlist item when stopped
 - because it falls back on the focused playlist item, it always displays something so long as your playlist is not empty
 - it displays all metadata regardless of `Preferences`
-- all extra infomration from `Playback Statistics` and 3rd party components are displayed in their own sections
+- all extra information from `Playback Statistics` and 3rd party components are displayed in their own sections
 - multi-value tags are displayed one per line to make them readable
 - you may right click the colum headers to turn alternate row shading on/off
 
