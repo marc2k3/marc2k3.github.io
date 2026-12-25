@@ -27,6 +27,9 @@ At first glance, it may look similar to the built in `Selection Properties` but 
 
 ## Changes
 
+### 1.4
+- More bug fixes.
+
 ### 1.3
 - Minor bug fixes.
 
