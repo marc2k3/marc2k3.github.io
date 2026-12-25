@@ -7,12 +7,22 @@
 [Download :material-download:](https://github.com/marc2k3/marc2k3.github.io/releases/latest/){ .md-button .md-button--primary }
 
 ## Usage
-This is a panel for `Default UI` and `Columns UI` which displays all possible information about the playing item or
-focused playlist item when playback is stopped.
+This is an embedded UI element for `Default UI` and `Columns UI`.
 
-One main feature is that it can display multi-value tags nicely like this:
+At first glance, it may look similar to the built in `Selection Properties` but the key differences are:
+
+- it's single item only preferring now playing or the focused playlist item when stopped
+- because it falls back on the focused playlist item, it always displays something so long as your playlist is not empty
+- it displays all metadata regardless of `Preferences`
+- all extra infomration from `Playback Statistics` and 3rd party components are displayed in their own sections
+- multi-value tags are displayed one per line to make them readable
 
 ![file info](../images/file-info.png)
+
+## Limitations
+This uses `foobar2000` `SDK` list controls which do not match how group headers look
+in `Columns UI` which is created totally independently. There are always going to be
+visual differences on any components built in the same way.
 
 ## Changes
 
