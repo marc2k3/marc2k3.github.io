@@ -22,7 +22,7 @@ At first glance, it may look similar to the built in `Selection Properties` but 
 
 !!! note
 	This uses `foobar2000` `SDK` list controls which do not match how group headers look
-	in `Columns UI` which is created totally independently. There are always going to be
+	in `Columns UI` which was authored totally independently. There are always going to be
 	visual differences on any components built in the same way.
 
 ## Changes
