@@ -27,6 +27,9 @@ At first glance, it may look similar to the built in `Selection Properties` but 
 
 ## Changes
 
+### 1.5
+- Fix font related bugs.
+
 ### 1.4
 - More bug fixes.
 
