@@ -54,6 +54,9 @@ The `Send` commands flush exisiting queue items first.
 
 ## Changes
 
+### 1.9
+- Fix font related bugs.
+
 ### 1.8
 - Update to latest `foobar2000` `SDK`.
 
