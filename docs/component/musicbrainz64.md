@@ -6,6 +6,12 @@
 
 [Download :material-download:](https://github.com/marc2k3/marc2k3.github.io/releases/latest/){ .md-button .md-button--primary }
 
+!!! note
+	This and most other `MusicBrainz` taggers are not working well at the moment. As per usual, we
+	can thank those AI cunts for that.
+
+	https://blog.metabrainz.org/2026/12/29/overloaded-apis-503-responses-and-the-global-rate-limit/
+
 ## Tag Mapping
 Before you consider using this to tag your files, it's important to note that it does
 not strictly adhere to the `Picard` tag mappings as documented [here](https://picard-docs.musicbrainz.org/en/appendices/tag_mapping.html).
